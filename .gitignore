@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+models/*.pt
+models/*.tmp
+mcts_cpp/*.so
+mcts_cpp/*.pyd
+mcts_cpp/*.obj
+mcts_cpp/*.exp
+mcts_cpp/*.lib
+mcts_cpp/build/
